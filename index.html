@@ -217,6 +217,75 @@
   .pub-meta{font-size:14px;color:var(--ink-2);margin:6px 0 0;}
   .pub-meta .venue{font-family:"Newsreader",serif;font-style:italic;color:var(--ink);font-size:15px;}
 
+
+  /* ================= SIDEBAR NAV ================= */
+  .side-nav{list-style:none;margin:0 0 30px;padding:0;font-size:14.5px;}
+  .side-nav li{margin-bottom:7px;}
+  .side-nav a{color:var(--ink-2);border-bottom:1px solid transparent;}
+  .side-nav a:hover{color:var(--accent);border-color:var(--accent);}
+  html{scroll-behavior:smooth;scroll-padding-top:20px;}
+  @media (max-width:860px){.side-nav{display:none;}.grid{grid-template-columns:minmax(0,1fr);}}
+  main,.sidebar{min-width:0;}
+  details.tl-more li{word-break:keep-all;overflow-wrap:anywhere;}
+
+  /* ================= PUBLICATIONS & TALKS BY YEAR ================= */
+  :root{--journal:#15574E;--proceedings:#67AC9E;--invited:#C08A2B;--presentation:#A39E90;}
+  .chart{display:flex;align-items:flex-end;gap:3px;margin:0 0 22px;}
+  .chart button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:stretch;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit;}
+  .chart .stack{display:flex;flex-direction:column-reverse;gap:1px;border-bottom:1px solid var(--ink);padding-bottom:1px;min-height:8px;}
+  .chart .cell{height:7px;background:var(--c);}
+  .chart .cell.off{opacity:.16;}
+  .chart .yr{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--ink-3);padding-top:6px;text-align:center;}
+  .chart button:hover .yr{color:var(--accent);}
+
+  .filters{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:16px 0;margin:0 0 6px;display:grid;gap:14px;}
+  .filters .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
+  .filters .lab{flex:0 0 100%;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
+  .chip{font:inherit;font-size:13.5px;color:var(--ink);background:none;border:1px solid var(--rule-dk);border-radius:1px;padding:3px 9px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;line-height:1.4;}
+  .chip:hover{border-color:var(--accent);}
+  .chip .n{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--ink-3);}
+  .chip .sw{width:9px;height:9px;background:var(--c);flex:none;}
+  .chip[aria-pressed="true"]{background:var(--band);border-color:var(--band);color:var(--band-ink);}
+  .chip[aria-pressed="true"] .n{color:var(--band-ink-2);}
+  .chip.type[aria-pressed="true"]{background:none;border-color:var(--ink);color:var(--ink);}
+  .chip.type[aria-pressed="true"] .n{color:var(--ink-3);}
+  .chip.type[aria-pressed="false"]{color:var(--ink-3);border-style:dashed;}
+  .chip.type[aria-pressed="false"] .sw{opacity:.25;}
+  .search{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;}
+  .search input{flex:1 1 240px;font:inherit;font-size:14.5px;color:var(--ink);background:#FAF9F5;border:1px solid var(--rule-dk);border-radius:1px;padding:7px 10px;}
+  .search input:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+  .search output{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);}
+  .linkbtn{font:inherit;font-size:13.5px;background:none;border:0;border-bottom:1px solid var(--rule-dk);padding:0;color:var(--accent);cursor:pointer;}
+  .linkbtn:hover{border-color:var(--accent);}
+
+  .yr-block{display:grid;grid-template-columns:72px 1fr;gap:22px;padding:24px 0;border-top:1px solid var(--rule);}
+  .yr-block:first-child{border-top:0;}
+  .yr-block:last-child{border-bottom:1px solid var(--rule);}
+  .yr-block > h3{margin:0;font-family:"Newsreader",serif;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-.01em;position:sticky;top:20px;align-self:start;}
+  .yr-block > h3 small{display:block;margin-top:5px;font-family:"JetBrains Mono",monospace;font-weight:400;font-size:10.5px;letter-spacing:.06em;color:var(--ink-3);}
+  .grp + .grp{margin-top:22px;}
+  .grp h4{margin:0 0 4px;font-family:"JetBrains Mono",monospace;font-weight:500;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);display:flex;align-items:center;gap:8px;}
+  .grp h4::before{content:"";width:9px;height:9px;background:var(--c);}
+  .grp ul{list-style:none;margin:0;padding:0;}
+  .grp li{padding:10px 0;font-size:15.5px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;}
+  .grp li + li{border-top:1px dotted var(--rule-dk);}
+  .grp li em{font-family:"Newsreader",serif;font-size:16.5px;}
+  .grp li a{color:var(--accent);border-bottom:1px solid var(--rule-dk);}
+  .grp li a:hover{border-color:var(--accent);}
+  .grp .tag{margin:0 8px 0 0;}
+  .lead{color:var(--ink-2);}
+  .topics{display:flex;flex-wrap:wrap;gap:0 14px;margin-top:3px;}
+  .topics button{font:inherit;font-size:12.5px;color:var(--ink-3);background:none;border:0;padding:0;cursor:pointer;}
+  .topics button::before{content:"/";font-family:"Gentium Plus",serif;color:var(--accent);opacity:.6;margin-right:4px;}
+  .topics button:hover{color:var(--accent);}
+  .empty{padding:20px 0;color:var(--ink-2);font-size:15px;}
+  @media (max-width:520px){
+    .yr-block{grid-template-columns:1fr;gap:12px;}
+    .yr-block > h3{position:static;}
+    .yr-block > h3 small{display:inline;margin-left:8px;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+
   footer{border-top:2px solid var(--ink);margin-top:8px;}
   footer .wrap{padding-top:22px;padding-bottom:56px;}
   .foot-in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
@@ -261,6 +330,14 @@
            onerror="this.style.display='none';document.getElementById('mono').style.display='grid';" />
       <div class="side-mono" id="mono" aria-hidden="true">HJ</div>
       <p class="role-line">Working at the phonetics–phonology interface.</p>
+      <div class="side-label">On this page</div>
+      <ul class="side-nav">
+        <li><a href="#interests">Research interests</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#grants">Grants &amp; funding</a></li>
+        <li><a href="#publications">Publications &amp; talks</a></li>
+      </ul>
       <div class="side-label">Contact</div>
       <ul class="contact-list">
         <li><span class="k">Email</span><a href="mailto:hyjang@skku.edu">hyjang@skku.edu</a></li>
@@ -270,7 +347,7 @@
 
     <main>
 
-      <section>
+      <section id="interests">
         <div class="sec-head"><span class="sec-mark">[</span><h2 class="sec-title">Research Interests</h2></div>
         <p class="lede">Working at the <em>phonetics–phonology interface</em>: how articulation shapes phonological representation, how speech is planned, and how it comes to carry social, affective, and clinical meaning.</p>
         <ul class="focus">
@@ -282,7 +359,7 @@
         </ul>
       </section>
 
-      <section>
+      <section id="experience">
         <div class="sec-head"><span class="sec-mark">[</span><h2 class="sec-title">Experience</h2></div>
 
         <div class="tl-item">
@@ -358,7 +435,7 @@
         </div>
       </section>
 
-      <section>
+      <section id="education">
         <div class="sec-head"><span class="sec-mark">[</span><h2 class="sec-title">Education</h2></div>
 
         <div class="tl-item">
@@ -405,7 +482,7 @@
         </div>
       </section>
 
-      <section>
+      <section id="grants">
         <div class="sec-head"><span class="sec-mark">[</span><h2 class="sec-title">Grants &amp; Funding</h2></div>
 
         <div class="tl-item current">
@@ -434,68 +511,37 @@
             <p class="tl-note">A Big Data-Based Approach to Understanding Korean Elderly Speakers’ Language: Presenting Strategies for Artificial Intelligence Modeling.</p>
           </div>
         </div>
+
+        <details class="tl-more" style="margin-top:18px;"><summary>Earlier projects, 2008–2022</summary>
+              <ul>
+                <li>2022.05 – 2022.12 · (국립국어원 용역) 이야기 완성 평가 말뭉치 연구 분석 사업 · 연구책임자: 송상헌 (고려대학교)</li>
+                <li>2021.05 – 2021.12 · (국립국어원 용역) 말뭉치 함의 분석 및 연구 사업 · 연구책임자: 송상헌 (고려대학교)</li>
+                <li>2021.05 – 2021.12 · (국립국어원 용역) 유사문장생성 말뭉치 연구분석사업 · 연구책임자: 김일환 (성신여자대학교)</li>
+                <li>2019.05 – 2020.02 · (국립국어원 용역) 국어 빅데이터 구축 말뭉치 통합 검증 사업 · 연구책임자: 최기선 (한국과학기술원)</li>
+                <li>2014.04 – 2014.11 · (삼성전자 민간지원) 상이어순 언어쌍 대상 번역요소기술 선행연구 · 연구책임자: 신효필 (서울대학교)</li>
+                <li>2012.09 – 2012.12 · (한국전자통신연구원 용역) SNS와 웹 텍스트 데이터에서의 콘텐츠 객체 수집 및 시험 검증 모듈 개발 · 연구책임자: 신효필 (서울대학교)</li>
+                <li>2011.05 – 2012.04 · (교육과학기술부 인문사회기초연구) 한국어 감정 분석 코퍼스 구축 · 연구책임자: 신효필 (서울대학교)</li>
+                <li>2011.03 – 2014.02 · (교육과학기술부 글로벌박사펠로우십 연구책임) 감정/평가 술어의 법성, 사실성 및 논항 구조 활용을 통한 한국어 감정분석 연구</li>
+                <li>2009.11 – 2010.10 · (교육과학기술부 기초연구과제지원) 문서의 자동 감정 분석을 위한 의미지향 사전 구축 · 연구책임자: 신효필 (서울대학교)</li>
+                <li>2008.07 – 2009.06 · (교육과학기술부 기초학문육성지원) 한국어 계통연구를 위한 알타이언어 디지털 아카이브 구축 · 연구책임자: 김주원 (서울대학교)</li>
+              </ul>
+        </details>
       </section>
 
-      <section>
-        <div class="sec-head"><span class="sec-mark">[</span><h2 class="sec-title">Selected Publications</h2></div>
-        <p class="pub-intro">A selection below. See the <a href="https://drive.google.com/file/d/1QhtHVPPOWRJgIvLKeuN8tRjVMTt18wuw/view?usp=sharing" target="_blank" rel="noopener">full CV</a> for the complete list.</p>
-
-        <a class="pub-link pub" href="https://doi.org/10.1016/j.lingua.2026.104135" target="_blank" rel="noopener">
-          <div class="pub-yr">2026</div>
-          <div>
-            <span class="pub-title">Phonological preparation in Korean: the role of syllable complexity and orthographic support <span class="arr">↗</span></span>
-            <p class="pub-meta">Jang, H. · <span class="venue">Lingua</span></p>
+      <section id="publications">
+        <div class="sec-head"><span class="sec-mark">[</span><h2 class="sec-title">Publications &amp; Talks</h2></div>
+        <p class="pub-intro">Every journal article, proceedings paper and talk, by year. Each cell in the chart is one item; select a year to jump to it. Also available as a <a href="https://drive.google.com/file/d/1QhtHVPPOWRJgIvLKeuN8tRjVMTt18wuw/view?usp=sharing" target="_blank" rel="noopener">CV (PDF)</a>.</p>
+        <div class="chart" id="chart" aria-label="Items per year"></div>
+        <div class="filters">
+          <div class="row" id="typeRow"><span class="lab">Type</span></div>
+          <div class="row" id="tagRow"><span class="lab">Topic</span></div>
+          <div class="search">
+            <input id="q" type="search" placeholder="Search title, co-author, venue, index" aria-label="Search publications and talks">
+            <output id="count"></output>
+            <button class="linkbtn" id="clear" type="button" hidden>Clear filters</button>
           </div>
-        </a>
-
-        <a class="pub-link pub" href="https://doi.org/10.1016/j.lingua.2024.103868" target="_blank" rel="noopener">
-          <div class="pub-yr">2025</div>
-          <div>
-            <span class="pub-title">How labial and alveolar consonants evoke the images of softness and cuteness? Experiments with Korean speakers <span class="arr">↗</span></span>
-            <p class="pub-meta">Jang, H. · <span class="venue">Lingua</span></p>
-          </div>
-        </a>
-
-        <a class="pub-link pub" href="https://www.tandfonline.com/doi/full/10.1080/08911762.2023.2299011" target="_blank" rel="noopener">
-          <div class="pub-yr">2024</div>
-          <div>
-            <span class="pub-title">How brand names affect consumer perceptions: sound symbolism of foreign brand names <span class="arr">↗</span></span>
-            <p class="pub-meta">Jang, H., Jang, J. Y. &amp; Kim, D. Y. · <span class="venue">Journal of Global Marketing</span></p>
-          </div>
-        </a>
-
-        <a class="pub-link pub" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0292460" target="_blank" rel="noopener">
-          <div class="pub-yr">2023</div>
-          <div>
-            <span class="pub-title">Subclinical articulatory changes of vowel parameters in Korean ALS patients with perceptually normal voices <span class="arr">↗</span></span>
-            <p class="pub-meta">Kim, J.-A., Jang, H. (co-1st) et al. · <span class="venue">PLOS ONE 18(10)</span></p>
-          </div>
-        </a>
-
-        <a class="pub-link pub" href="https://ans-names.pitt.edu/ans/article/view/2537" target="_blank" rel="noopener">
-          <div class="pub-yr">2023</div>
-          <div>
-            <span class="pub-title">Monosyllabic affective hypocoristics of Korean names: formation and segmental alternation <span class="arr">↗</span></span>
-            <p class="pub-meta">Jang, H. · <span class="venue">Names: A Journal of Onomastics 71(2)</span></p>
-          </div>
-        </a>
-
-        <a class="pub-link pub" href="https://compass.onlinelibrary.wiley.com/doi/10.1111/lnc3.12447" target="_blank" rel="noopener">
-          <div class="pub-yr">2022</div>
-          <div>
-            <span class="pub-title">A tutorial on articulatory muscles and ArtiSynth: tongue &amp; suprahyoid muscles, and a 3D tongue model <span class="arr">↗</span></span>
-            <p class="pub-meta">Jang, H. · <span class="venue">Language and Linguistics Compass</span></p>
-          </div>
-        </a>
-
-        <a class="pub-link pub" href="https://doi.org/10.1016/j.langsci.2020.101289" target="_blank" rel="noopener">
-          <div class="pub-yr">2021</div>
-          <div>
-            <span class="pub-title">How cute do I sound to you? Gender and age effects in the Korean baby-talk register, Aegyo <span class="arr">↗</span></span>
-            <p class="pub-meta">Jang, H. · <span class="venue">Language Sciences</span></p>
-          </div>
-        </a>
-
+        </div>
+        <div id="years"></div>
       </section>
 
     </main>
@@ -508,6 +554,263 @@
     <span><a href="mailto:hyjang@skku.edu">hyjang@skku.edu</a></span>
   </div>
 </footer>
+
+<script>
+/* =====================================================================
+   DATA: edit only this block. The chart, counts, year groups and topics
+   rebuild themselves.
+
+   To add a paper or talk, add one line to ITEMS (any position; within a
+   year, earlier lines are shown first):
+     { year: 2027, type: "journal", index: "KCI", text: "Title. *Journal* 1(1), 1-10. https://doi.org/..." },
+   - type     : "journal" | "proceedings" | "invited" | "presentation"
+   - index    : indexing label, journals only (optional)
+   - selected : true puts the item in the "Selected" view (optional)
+   - text     : *asterisks* make italics; http(s) addresses become links
+   - tags     : if omitted, TOPIC_RULES assigns topics from words in the text.
+                To set them by hand: tags: ["Prosody & voice", "L2 English"]
+   ===================================================================== */
+
+// Topic rules: an item gets the topic when its text matches the pattern
+// (regular expression, case-insensitive).
+const TOPIC_RULES = [
+  ["Articulation",               "articulat|조음|muscle|tongue|artisynth|3D 혀"],
+  ["Phonological preparation",   "phonological preparation|음운 준비|priming|점화"],
+  ["Sound symbolism",            "sound symbolism|cute|softness|귀여움|포켓몬|brand|aegyo|음성-의미"],
+  ["Prosody & voice",            "prosod|politeness|polite|공손|sarcasm|pause|voice|speech rate|고조"],
+  ["Aging speech",               "elderly|older|aging|later adulthood|노년"],
+  ["Clinical speech",            "\\bALS\\b|amyotrophic|dysarthria"],
+  ["L2 English",                 "\\bL2\\b|영어 학습자"],
+  ["Vowel harmony",              "vowel harmony|움라우트"],
+  ["OCP & dissimilation",        "\\bOCP\\b|dissimilation|co-occurrence"],
+  ["Palatalization",             "palataliz|palatal|구개음화"],
+  ["Gradience & subfeatures",    "gradien|subfeatur"],
+  ["Nasal patterns",             "nasal|비음"],
+  ["Names & word formation",     "\\bnames?\\b|hypocoristic|blending|nonce|애칭"],
+  ["Language models & ASR",      "language model|언어모델|chatgpt|whisper|신경망|neural"],
+  ["Corpus",                     "corpus|코퍼스|말뭉치|KOSAC|빅데이터"],
+  ["Sentiment analysis",         "sentiment|감정 및 의견|factive"],
+  ["Temporal annotation",        "timeml|ktarsqi|시간 표현"],
+  ["Teaching (PBL)",             "PBL"],
+];
+
+const ITEMS = [
+  { year: 2026, type: "journal", index: "A&HCI, SSCI", selected: true, text: "Phonological Preparation in Korean: The Role of Syllable Complexity and Orthographic Support. *Lingua* 335, e104135. https://doi.org/10.1016/j.lingua.2026.104135" },
+  { year: 2026, type: "journal", index: "SCOPUS", text: "A Muscle-Based Articulatory and OT Account of Japanese /t/-Alternations. *Linguistic Research* 43(1), 227-256. https://doi.org/10.17250/khisli.43.1.202603.009." },
+  { year: 2026, type: "journal", index: "SCOPUS", text: "(with 최혜원, 김수연, 권은재, 송상헌). Speech Rate and Disfluencies in Korean Elderly Speech: A Corpus Study of Age, Gender, and Regional Variation. Communication Sciences and Disorders 31(1), 140-155. https://doi.org/10.12963/csd.260186." },
+  { year: 2026, type: "journal", index: "KCI", text: "Vowel Lengthening as a Marker of Dysarthria Status in ALS: Evidence from Read Speech. 말소리와음성과학 18(3), 109-115." },
+  { year: 2026, type: "journal", index: "KCI", text: "Prime processing modality and the stability of Korean sub-syllabic priming in online picture naming. 언어 51(2), 303-321." },
+  { year: 2026, type: "journal", index: "KCI", text: "한국어 화자의 한국어와 영어 산출에서의 음절 핵 점화 효과. 음성음운형태론연구 32(1), 97-116." },
+  { year: 2026, type: "journal", index: "KCI", text: "Phonology in the Age of Large Language Models. 언어 51(1), 29-53." },
+  { year: 2025, type: "journal", index: "A&HCI, SSCI", selected: true, text: "How Labial and Alveolar Consonants Evoke the Images of Softness and Cuteness? Experiments with Korean speakers. *Lingua* 314, e103868. https://doi.org/10.1016/j.lingua.2024.103868" },
+  { year: 2025, type: "journal", index: "KCI", text: "(with 김수연, 최혜원, 송상헌, 옥성수). Null Argument Reconstruction in Korean Elderly Speech: A Data-driven Reassessment of Predicate Ratios. 언어 50(4), 1171-1193." },
+  { year: 2025, type: "journal", index: "KCI", text: "(with 노강산, 김수연, 최혜원, 송상헌). 한국어 사회적 사용역에 대한 연구문 분석: 연령, 성별, 지역을 중심으로. 언어학 연구 77, 229-260." },
+  { year: 2025, type: "journal", index: "KCI", text: "(제1저자, with 김수연, 최혜원, 송상헌). Voice Cues in Emotional Expression Among Older Korean Speakers. 음성음운형태론연구 31(2), 227-246." },
+  { year: 2025, type: "journal", index: "KCI", text: "(with 옥성수, 김수연, 최혜원, 송상헌). Predicate use patterns in elderly Korean speech: Effects of aging and education. 언어과학연구 113, 105-127." },
+  { year: 2025, type: "journal", index: "KCI", text: "(with 문경민, 최혜원, 김수연, 송상헌, 옥성수). 한국 중노년층 화자의 의문문 사용 양상: 코퍼스 기반 분석. 언어과학 32(2), 29-51." },
+  { year: 2025, type: "journal", index: "KCI", text: "한국어 움라우트 피동화주 선호도에 대한 조음적 이해. 언어 50(1), 407-422." },
+  { year: 2024, type: "journal", index: "ESCI, SCOPUS", selected: true, text: "(제1저자, with Ju Yeun Jang & Do Yuon Kim) How Brand Names Affect Consumer Perceptions: An Experimental Study on the Sound Symbolism of Foreign Brand Names. *Journal of Global Marketing*. https://doi.org/10.1080/08911762.2023.2299011" },
+  { year: 2024, type: "journal", index: "KCI", text: "(제1저자, with 김수연, 최혜원, 송상헌). 노년층 화자의 모음 공간 연구: 빈도 기반 포먼트 분석. 언어학 100. 29-45." },
+  { year: 2024, type: "journal", index: "KCI", text: "(제1저자, with 김수연, 최혜원, 송상헌). 빅데이터를 활용한 노년층 화자의 자유 발화 음성 특성 분석 연구. 언어와 정보 사회 53, 131-152." },
+  { year: 2024, type: "journal", index: "KCI", text: "(with 노강산, 김수연, 최혜원, 송상헌). 사회언어학 연구를 위한 한국어 미세조정 언어모델. 사회언어학 32(3), 41-64." },
+  { year: 2023, type: "journal", index: "A&HCI, SSCI", selected: true, text: "Monosyllabic affective hypocoristics of Korean names: formation and segmental alternation. *Names: A Journal of Onomastics* 71(2), 46-60. https://doi.org/10.5195/names.2023.2537." },
+  { year: 2023, type: "journal", index: "SCIE", selected: true, text: "(공동1저자, with Jin-Ah Kim, Yoonji Choi, Young Gi Min, Yoon-Ho Hong, Jung-Joon Sung, & Seok-Jin Choi) Subclinical articulatory changes of vowel parameters in Korean amyotrophic lateral sclerosis patients with perceptually normal voices. *PLoS One* 18(10), e0292460. https://doi.org/10.1371/journal.pone.0292460" },
+  { year: 2023, type: "journal", index: "SCOPUS", text: "(교신저자, with 강소미, 장주연). 코퍼스를 활용한 한국 사회 10년 비건 패션, 뷰티 변화 분석. 한국의류학회지 47(4), 625-645. https://doi.org/10.5850/JKSCT.2023.47.4.625" },
+  { year: 2023, type: "journal", index: "KCI", text: "(교신저자, with Yanlin Wang). Translation of Nonce Names in Different Language Privilege: A Comparative Analysis of Two Bilingual Dr. Seuss Nursery Rhyme Editions. 새한영어영문학 30(4), 197-218." },
+  { year: 2023, type: "journal", index: "KCI", text: "Exploring Linguistic Productivity of ChatGPT: A Comparison to L2 Learners in English Blending. 언어학 96, 79-98." },
+  { year: 2023, type: "journal", index: "KCI", text: "(교신저자, with Yanlin Wang). Translating the Nonce Names of Dr. Seuss into Chinese. 새한영어영문학 65(3), 107-131." },
+  { year: 2023, type: "journal", index: "KCI", text: "문제 해결의 단계별 학습을 위한 대학 PBL 수업 설계: 영어발음연습 수업 사례 연구. 새한영어영문학 65(1), 209-234." },
+  { year: 2022, type: "journal", index: "ESCI, SCOPUS", selected: true, text: "A tutorial on articulatory muscles and Artisynth. *Language and Linguistics Compass* 16(3), e12447. https://doi.org/10.1111/lnc3.12447." },
+  { year: 2022, type: "journal", index: "KCI", text: "(교신저자, with 김나영). It’s F-ing Okay!: 영어 f-word의 화용론적 기능에 대한 코퍼스 연구. 언어와 정보 사회 47, 75-98." },
+  { year: 2021, type: "journal", index: "A&HCI, SSCI", selected: true, text: "How cute do I sound to you?: Gender and age effects in the use and evaluation of Korean baby-talk register, Aegyo. *Language Sciences* 83, 101289. https://doi.org/10.1016/j.langsci.2020.101289." },
+  { year: 2021, type: "journal", index: "KCI", text: "순환 신경망을 활용한 조음 정보와 음운 자질의 연결. 언어과학 28(4), 227-247." },
+  { year: 2021, type: "journal", index: "KCI", text: "Atypical blending with proper names: A case study of Korean fandom names. 음성음운형태론연구 27(1), 77-98." },
+  { year: 2020, type: "journal", index: "KCI", text: "(제 1저자, with 김태우). 한국어 방언의 비음-저해음 관련 현상의 검토-. 언어학 88, 167-195." },
+  { year: 2020, type: "journal", index: "KCI", text: "포켓몬 데이터를 통해 살펴본 한국어 음성-의미 대응 양상 연구. 언어와 정보 사회 41, 87-110." },
+  { year: 2020, type: "journal", index: "KCI", text: "Segmental factors in variations of Korean vowel harmony: A corpus approach. 언어 45(3), 745-764." },
+  { year: 2020, type: "journal", index: "KCI", text: "Palatals contribute to syllable weight: evidence from Spanish stress assignment. 음성음운형태론연구 26(2), 321-340." },
+  { year: 2012, type: "journal", index: "KCI", text: "(with 김문형, 조유미, 유현조, 김윤신, 남승호, 신효필). 한국어 집합 시간 표현의 의미 유형과 표상. 언어와 정보 16(1), 25-43." },
+  { year: 2011, type: "journal", index: "KCI", text: "(with 유현조, 남승호, 신효필, 김윤신, 조유미). 한국어 TimeML - 텍스트의 사건 및 시간 정보 연구. 언어와 정보 15(1), 31-62." },
+  { year: 2010, type: "journal", index: "KCI", text: "(제 1저자, with 신효필). Sentiment Analysis of Korean Using Effective Linguistics Features and Adjustment of Word Senses. 언어와 정보 14(2), 33-46." },
+
+  { year: 2025, type: "proceedings", text: "Not just structurally central: The nucleus in phonological preparation by Korean speakers. *Proceedings of Meetings on Acoustics* 60, 060001. AIP Publishing. https://doi.org/10.1121/2.0002226 [SCOPUS-indexed]" },
+  { year: 2020, type: "proceedings", text: "Register-specific phonology in core grammar: expressive strategies in Korean Aegyo. In *Japanese/Korean Linguistics* Vol. 26. 43-54. CSLI Publications." },
+  { year: 2017, type: "proceedings", text: "A constraint schema for the OCP: Modeling scalar interactions. In *Proceedings of the 52nd annual meeting of the Chicago Linguistic Society* (CLS 52), 299-311. University of Chicago." },
+  { year: 2017, type: "proceedings", text: "Decay of Ungrounded Rules: Vowel Harmony of Middle Korean in Contemporary Korean. In *Proceedings of the Generative Linguistic in Old World (GLOW) in Asia XI*, 87-101. MIT Working Papers in Linguistics." },
+  { year: 2017, type: "proceedings", text: "Interactions between similarity and proximity in dissimilation: Swedish case study. In *Proceedings of the 34th West Coast Conference on Formal Linguistics* (WCCFL 34), 277-286. Cascadilla Press." },
+  { year: 2013, type: "proceedings", text: "(제 1저자, with Munhyong Kim, & Hyopil Shin). KOSAC: A Full-fledged Korean Sentiment Analysis Corpus. In *Proceedings of the 27th Pacific Asia Conference on Language, Information and Computation* (PACLIC 27), 366-373. Taipei, Taiwan." },
+  { year: 2013, type: "proceedings", text: "(with 김문형, 조유미, 신효필). KOSAC(Korean Sentiment Analysis Corpus): 한국어 감정 및 의견 분석 코퍼스. 2013년 컴퓨터종합학술대회 발표집, 650-652. Korea." },
+  { year: 2012, type: "proceedings", text: "(with Shin, Hyopil, Munhyong Kim, Yu-Mi Jo, & Andrew Cattle). Annotation Scheme for Constructing Sentiment Corpus in Korean. In *Proceedings of the 26th Pacific Asia Conference on Language, Information and Computation* (PACLIC 26), 181-190. Bali, Indonesia." },
+  { year: 2010, type: "proceedings", text: "(제 1저자, with Hyopil Shin). Language-Specific Sentiment Analysis in Morphologically Rich Languages. In *Proceedings of the 23rd International Conference on Computational Linguistics* (COLING 2010), 498-506. Beijing, China." },
+  { year: 2010, type: "proceedings", text: "(제 1저자, with Hyopil Shin). Effective Use of Linguistic Features for Sentiment Analysis of Korean. In *Proceedings of the 24th Pacific Asia Conference on Language, Information and Computation* (PACLIC 24), 173-182. Sendai, Japan." },
+  { year: 2009, type: "proceedings", text: "(with Seohyun Im, Hyunjo You, Seungho Nam, & Hyopil Shin). KTimeML: Specification of Temporal and Event Expressions in Korean Text. In *Proceedings of the 7th workshop on Asian Language Resources in conjunction with ACL-IJCNLP 2009*, 115-122. Suntec City, Singapore." },
+  { year: 2009, type: "proceedings", text: "(with 임서현, 김윤신, 조유미, 고민수, 남승호, 신효필). KTARSQI: 한국어 텍스트의 시간 및 사건 표현 주석. 2009년도 제21회 한글 및 한국어 정보처리 학술대회 자료집, 130-135. Korea." },
+
+  { year: 2024, type: "invited", text: "소리로 보는 귀여움: 애교, 애칭, 그리고 포켓몬. 문과대학 제23회 휴먼키움, 성균관대학교, Seoul, Korea. June 7." },
+  { year: 2022, type: "invited", text: "Articulatory Understanding of /t/ Palatalization and Affrication in Japanese. Invited talk at the workshop of Linguistics and Data Science in Collaboration 5 (DaSiC 5), University of Tsukuba, Tsukuba, Japan. Jan 20. [Online]" },
+  { year: 2021, type: "invited", text: "Articulatory Knowledge in Phonological Computation. Online meeting for Research Reading and Discussion, The Phonology-Morphology Circle of Korea. Seoul, Korea. Mar 13. [Online]" },
+  { year: 2020, type: "invited", text: "From the tongue musculature to the phonological typology: a case study of coronal palatalization. Colloquium talk, the Department of Linguistics, Seoul National University, Seoul, Korea. Nov 13. [Online]" },
+
+  { year: 2026, type: "presentation", text: "(with Keechan Hong). Does Model Choice Matter? Comparing Whisper medium.en and large-v3 on Korean Accented L2 English. The Seoul International Conference on Linguistics (SICOL) 2026. 성신여자대학교. Aug 11." },
+  { year: 2026, type: "presentation", text: "(with Keechan Hong). From Intermediate to Native-Like: Whisper‘s sensitivity to Prosodic Boundaries in Korean L2 English. Poster. 2026 한국음성학회-한국음운론학회 봄 공동학술대회. 서울시립대학교. June 13." },
+  { year: 2026, type: "presentation", text: "Pause-Induced Speech Re-initiation in Later Adulthood. Poster. Hanyang International Symposium on Phonetics and Cognitive Sciences of Language 2026 (HISPhonCog 2026). May 22." },
+  { year: 2026, type: "presentation", text: "(with Yunseo Choi & Seojeong Heo) Performing Intimacy: Prosodic Strategies in Fan-Directed Speech. Oral. The 12th Conference on Language, Discourse, and Cognition (CLDC 12). May 2." },
+  { year: 2026, type: "presentation", text: "(with Jihyun Ryu & Seongmin Kwak) Prosodic Encoding of Sarcasm in Korean: Effects of Sentence-Final Morphology. Poster. The 12th Conference on Language, Discourse, and Cognition (CLDC 12). May 2." },
+  { year: 2026, type: "presentation", text: "What Happens After a Pause? Prosodic and Phonatory Reset Effects Following Interjections in Korean. The Aging Mind: How Aging Shapes Language, Intelligence, and the Brain. January 20." },
+  { year: 2025, type: "presentation", text: "(with 박도리). 한국어 공손 발화의 음성적 실현에 대한 연구. 제52회 국어학회 전국학술대회. December 19." },
+  { year: 2025, type: "presentation", text: "Not Just Structurally Central: The Nucleus in L1 and L2 Phonological Preparation by Korean Speakers. Poster. The joint Acoustical Society of America (ASA)/ Acoustical Society of Japan (ASJ) meeting. December 5." },
+  { year: 2025, type: "presentation", text: "(with Do Rhee Bak). Not Just Polite: Phonetic Realization of Politeness Subcategories and Hyperdeference in Korean. Poster. The joint Acoustical Society of America (ASA)/ Acoustical Society of Japan (ASJ) meeting. December 3." },
+  { year: 2025, type: "presentation", text: "(with Do Rhee Bak) Reconsidering Politeness in Korean: acoustic evidence for Deference, Politeness, and Formality as separate categories. 2025 한국음성학회 가을 학술대회. 건국대학교. October 25." },
+  { year: 2025, type: "presentation", text: "Phonological Preparation Units in Korean-English L2 Speech Production. Poster. 2025 The Annual Meeting on Phonology (AMP) at Berkeley, September 27. [Online]" },
+  { year: 2025, type: "presentation", text: "(제 1저자, with Soo-Yeon Kim, Hye-Won Choi, & Sanghoun Song) The Influence of Age and Gender on Voice Quality in Emotional Expression among Middle-Aged and Elderly Korean Speakers. Poster. 19th International Pragmatics Conference, Jun 26." },
+  { year: 2025, type: "presentation", text: "(with Soo-Yeon Kim, Sungsoo Ok, Hye-Won Choi, & Sanghoun Song) Effects of Aging and Education on Pragmatic Dependency and Syntactic Complexity in Korean Speech. Poster. 19th International Pragmatics Conference, Jun 26." },
+  { year: 2025, type: "presentation", text: "(with Keechan Hong). Production and Perception of Prosodic Cues by L2 English Learners for Structural Disambiguation. 2025 한국음성학회/한국음운론학회 /한국영어학학회 봄 공동학술대회, 서울대학교. May 24." },
+  { year: 2025, type: "presentation", text: "한국인 영어 학습자의 음운 준비 단위. 2025 한국음성학회/한국음운론학회 /한국영어학학회 봄 공동학술대회, 서울대학교. May 24." },
+  { year: 2024, type: "presentation", text: "(공동 1저자, with Juyeun Jang). Silhouettes in Sound: Exploring Font Styles and Sound Characteristics in Consumer Perception of Foreign Fashion Brands. Poster. The 2024 International Textile and Apparel Association (ITAA) Annual Conference, Nov 23." },
+  { year: 2024, type: "presentation", text: "노년층 언어 모음 발화의 음성학적 특징. 2024 여름 언어학 공동학술대회 (한국어학회, 언어정보학회, 충남대 HUSS 사업단, 충남대 언어학과), 충남대학교. Aug 21." },
+  { year: 2023, type: "presentation", text: "(with Yanlin Wang). The translation of Dr. Seuss’s nonce-words into Chinese. 새한영어영문학회 2023년 봄 학술발표회, 부경대학교. May 13." },
+  { year: 2022, type: "presentation", text: "한국어 움라우트 피동화주 선호도에 대한 조음적 이해. 한국언어과학회 2022 여름학술대회. Aug 18. [Online]" },
+  { year: 2022, type: "presentation", text: "문제중심학습(PBL)과 언어학 교육. 한국언어과학회 2022 겨울학술대회. Feb 17. [Online]" },
+  { year: 2022, type: "presentation", text: "(공동 1저자, with Ju Yeun Jang & Do Yuon Kim). What makes a difference, sounds or letter shapes? An experimental study on the sound symbolism of brand names -focusing on Korean and American consumers-. Poster. 2022 International Conference on Clothing and Textiles. May 26. [Online]" },
+  { year: 2021, type: "presentation", text: "일본어 설정음 구개음화와 파찰음화에 대한 조음적 이해: 3D 혀 모델 시뮬레이션과 신경망 학습의 활용. 한국언어과학회 2021 여름학술대회. Aug 19. [Online]" },
+  { year: 2021, type: "presentation", text: "신경망 모델 학습을 통한 조음 정보의 음운 자질 표상 연구. 2021년 한국언어학회 여름학술대회. Aug 17. [Online]" },
+  { year: 2020, type: "presentation", text: "한국어의 성문파열음과 고조. SNU Workshop on Empirical and Laboratory Linguistics (SWELL 2020). Dec 23. [Online]" },
+  { year: 2020, type: "presentation", text: "The polarity of gradient featural representations: A case study of coronal palatalization. The 2020 Berkeley Linguistic Society Workshop - Phonological Representations: At the crossroad between gradience and categoricity (BLS 2020), University of California, Berkeley, Berkeley, USA, Feb 8." },
+  { year: 2019, type: "presentation", text: "Learning hidden gradient features: from muscular activation to featural representation. Poster. The 2019 Annual Meeting on Phonology (AMP 2019), Stony Brook University, Stony Brook, USA, Oct 12." },
+  { year: 2019, type: "presentation", text: "Computing the gradient mind: from muscular coordination to phonological typology. Poster. The 12th Generative Linguistics in the Old World in Asia (GLOW in Asia 12), Seoul, Korea. August 9." },
+  { year: 2019, type: "presentation", text: "(공동 1저자, with Stephanie S. Shih). Categoricity in gradience. Princeton Phonology Forum 2019, Princeton, USA, April 6." },
+  { year: 2019, type: "presentation", text: "Emergent phonological subfeatures from articulatory synergies: simulations of coronal palatalization. The 93th Annual Meeting of the Linguistic Society of America (LSA 2019), New York, USA. January 5." },
+  { year: 2018, type: "presentation", text: "Contribution of the tongue tip retraction in the articulation of high vowels. Poster. The 176th Meeting of Acoustical Society of America (ASA) and 2018 Acoustics Week in Canada, Victoria, Canada. November 8." },
+  { year: 2018, type: "presentation", text: "Articulatory-based subfeatural representations: tongue tip perturbation made by high vowels. Poster. The 2018 Annual Meeting on Phonology (AMP 2018), University of California, San Diego, USA. October 5." },
+  { year: 2018, type: "presentation", text: "Tongue tip as a synergy component in vowel articulations. The 7th International Conference on Phonology and Morphology (ICPM 7), Seoul National University, Seoul, Korea. June 29." },
+  { year: 2017, type: "presentation", text: "The direction of decay of Korean “vowel harmony” rule. The 20th Biennial Meeting of the International Circle of Korean Linguistics (ICKL 20), the University of Helsinki, Helsinki, Finland. June 27." },
+  { year: 2016, type: "presentation", text: "Effects of phonetic naturalness in decay of Korean vowel harmony. Poster. The 5th Joint Meeting Acoustical Society of America (ASA) and Acoustical Society of Japan, Hilton Hawaiian Village Waikiki Beach Resort, Honolulu, Hawaii. November 29." },
+  { year: 2016, type: "presentation", text: "/o/-stems as faster late-starters in decay of Korean vowel harmony. Poster. The 24th Japanese/Korean Linguistics Conference (JK 24), the National Institute for Japanese Language and Linguistics, Tokyo, Japan. October 15." },
+  { year: 2016, type: "presentation", text: "Modeling of the interaction between two scales in dissimilation and co-occurrence restrictions. Poster. The Southern California April Meeting on Phonology (SCAMP), UC San Diego, San Diego, USA. April 9." },
+  { year: 2015, type: "presentation", text: "Cumulative OCP effects in Middle Korean Tone Alternation. The 19th Biennial Meeting of the International Circle of Korean Linguistics (ICKL 19), The University of Chicago, Chicago, USA. July 24." },
+  { year: 2014, type: "presentation", text: "Nasal Consonant Epenthesis before Obstruents in Korean. Poster. The 5th International Conference on Phonology and Morphology (ICPM 5), Chonnam National University, Gwangju, Korea. July 5." },
+  { year: 2014, type: "presentation", text: "The Problem of Nasal Consonant Epenthesis. Poster. The 22nd Manchester Phonology Meeting (MFM 22), University of Manchester, Manchester, UK. May 31. & The 10th Generative Linguistics in the Old World in Asia (GLOW in Asia X), National Tsinghua University, Hsinchu, Taiwan. May 24." },
+  { year: 2012, type: "presentation", text: "Adopting Factive Information to Sentiment Analysis. Poster. The 22nd Meeting of Computational Linguistics at the Netherlands (CLIN 22), Tilburg, the Netherlands. January 20." },
+  { year: 2011, type: "presentation", text: "한국어 차용어에서의 영어 장애음 경음화 현상에 대한 실험 음성학적 연구. 2011년 한국언어학회 여름학술대회. June 3." },
+];
+
+/* ======================= nothing to edit below ======================= */
+const TYPES = [
+  ["journal", "Journal articles"],
+  ["proceedings", "Proceedings papers"],
+  ["invited", "Invited talks"],
+  ["presentation", "Conference presentations"],
+];
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+function rich(s) {
+  let h = esc(s);
+  h = h.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  h = h.replace(/https?:\/\/[^\s<]+/g, (u) => {
+    const tail = (u.match(/[.,;)]+$/) || [""])[0];
+    const url = tail ? u.slice(0, -tail.length) : u;
+    return '<a href="' + url + '" target="_blank" rel="noopener">' + url.replace(/^https?:\/\//, "") + "</a>" + tail;
+  });
+  return h;
+}
+function itemHTML(it) {
+  const m = it.text.match(/^\([^)]*\)\.?\s*/);
+  const lead = m ? '<span class="lead">' + rich(m[0]) + "</span>" : "";
+  const idx = it.index ? '<span class="tag">' + esc(it.index) + "</span>" : "";
+  return idx + lead + rich(m ? it.text.slice(m[0].length) : it.text);
+}
+
+const rules = TOPIC_RULES.map(([name, pat]) => [name, new RegExp(pat, "i")]);
+ITEMS.forEach((it, i) => {
+  it.id = i;
+  if (!it.tags) it.tags = rules.filter(([, re]) => re.test(it.text)).map(([n]) => n);
+  it.hay = (it.text + " " + (it.index || "") + " " + it.tags.join(" ")).toLowerCase();
+});
+
+const state = { types: new Set(TYPES.map((t) => t[0])), tag: null, q: "", selected: false };
+const match = (it) => state.types.has(it.type) && (!state.selected || it.selected) && (!state.tag || it.tags.includes(state.tag)) && (!state.q || it.hay.includes(state.q));
+
+const typeBtns = {};
+TYPES.forEach(([key, label]) => {
+  const b = el("button", "chip type"); b.type = "button"; b.style.setProperty("--c", "var(--" + key + ")");
+  b.append(el("span", "sw"), el("span", "", label), el("span", "n", ITEMS.filter((i) => i.type === key).length));
+  b.onclick = () => { state.types.has(key) ? state.types.delete(key) : state.types.add(key); render(); };
+  typeBtns[key] = b; $("typeRow").append(b);
+});
+const selBtn = el("button", "chip"); selBtn.type = "button";
+selBtn.append(el("span", "", "Selected"), el("span", "n", ITEMS.filter((i) => i.selected).length));
+selBtn.onclick = () => { state.selected = !state.selected; render(); };
+$("typeRow").append(selBtn);
+
+const tagBtns = {};
+TOPIC_RULES.map((r) => r[0]).concat([...new Set(ITEMS.flatMap((i) => i.tags))].filter((t) => !TOPIC_RULES.some((r) => r[0] === t)))
+  .forEach((tag) => {
+    const n = ITEMS.filter((i) => i.tags.includes(tag)).length; if (!n) return;
+    const b = el("button", "chip"); b.type = "button";
+    b.append(el("span", "", tag), el("span", "n", n));
+    b.onclick = () => { state.tag = state.tag === tag ? null : tag; render(); };
+    tagBtns[tag] = b; $("tagRow").append(b);
+  });
+$("q").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
+$("clear").onclick = () => { state.types = new Set(TYPES.map((t) => t[0])); state.tag = null; state.q = ""; state.selected = false; $("q").value = ""; render(); };
+
+/* chart: one cell per item */
+const allYears = ITEMS.map((i) => i.year);
+const minY = Math.min(...allYears), maxY = Math.max(...allYears);
+const cells = {};
+for (let y = minY; y <= maxY; y++) {
+  const col = el("button"); col.type = "button";
+  const stack = el("div", "stack");
+  const inYear = ITEMS.filter((i) => i.year === y);
+  TYPES.forEach(([key]) => inYear.filter((i) => i.type === key).forEach((i) => {
+    const c = el("span", "cell"); c.style.setProperty("--c", "var(--" + key + ")"); cells[i.id] = c; stack.append(c);
+  }));
+  col.append(stack, el("span", "yr", "\u2019" + String(y).slice(2)));
+  col.setAttribute("aria-label", y + ", " + inYear.length + (inYear.length === 1 ? " item" : " items"));
+  col.title = y + ": " + inYear.length;
+  col.onclick = () => { const t = $("y" + y); if (t) t.scrollIntoView(); };
+  $("chart").append(col);
+}
+
+function render() {
+  const shown = ITEMS.filter(match);
+  ITEMS.forEach((i) => cells[i.id].classList.toggle("off", !match(i)));
+  TYPES.forEach(([k]) => typeBtns[k].setAttribute("aria-pressed", state.types.has(k)));
+  selBtn.setAttribute("aria-pressed", state.selected);
+  Object.keys(tagBtns).forEach((t) => tagBtns[t].setAttribute("aria-pressed", state.tag === t));
+  const filtered = shown.length !== ITEMS.length;
+  $("count").textContent = filtered ? shown.length + " of " + ITEMS.length + " items" : ITEMS.length + " items";
+  $("clear").hidden = !filtered;
+
+  const root = $("years"); root.textContent = "";
+  if (!shown.length) { root.append(el("p", "empty", "No items match these filters. Clear them to see everything.")); return; }
+  for (let y = maxY; y >= minY; y--) {
+    const inYear = shown.filter((i) => i.year === y); if (!inYear.length) continue;
+    const sec = el("div", "yr-block"); sec.id = "y" + y;
+    const h = el("h3", "", String(y)); h.append(el("small", "", inYear.length + (inYear.length > 1 ? " items" : " item")));
+    const body = el("div");
+    TYPES.forEach(([key, label]) => {
+      const list = inYear.filter((i) => i.type === key); if (!list.length) return;
+      const g = el("div", "grp"); g.style.setProperty("--c", "var(--" + key + ")");
+      g.append(el("h4", "", label));
+      const ul = el("ul");
+      list.forEach((it) => {
+        const li = el("li"); li.innerHTML = itemHTML(it);
+        if (it.tags.length) {
+          const tg = el("div", "topics");
+          it.tags.forEach((t) => { const b = el("button", "", t); b.type = "button"; b.title = "Show only " + t; b.onclick = () => { state.tag = t; render(); $("publications").scrollIntoView(); }; tg.append(b); });
+          li.append(tg);
+        }
+        ul.append(li);
+      });
+      g.append(ul); body.append(g);
+    });
+    sec.append(h, body); root.append(sec);
+  }
+}
+render();
+</script>
 
 </body>
 </html>
